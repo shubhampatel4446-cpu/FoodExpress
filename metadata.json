@@ -1,0 +1,6 @@
+{
+  "name": "FoodExpress",
+  "description": "Full-stack food delivery web application featuring interactive maps, real-time order tracking, and multi-role dashboards for customers, restaurant owners, delivery partners, and admins.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
